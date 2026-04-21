@@ -1,0 +1,31 @@
+name: RA-CodeRedeem
+version: 1.0
+main: com.rajaaditya.coderedeem.CodeRedeem
+api-version: 1.21
+author: RajaAditya
+website: https://rajaaditya.my.id/
+description: Advanced redeem code system with GUI management
+
+commands:
+  redeem:
+    description: Redeem code system
+    usage: /<command> [create|edit|delete|list|reload] [code] [hours] [maxPlayers]
+    aliases: [rdm, code]
+
+permissions:
+  coderedeem.use:
+    description: Use redeem codes
+    default: true
+  coderedeem.admin:
+    description: Full access to redeem commands
+    default: op
+  coderedeem.edit:
+    description: Edit codes via GUI
+    default: op
+  coderedeem.*:
+    description: All CodeRedeem permissions
+    default: op
+    children:
+      coderedeem.use: true
+      coderedeem.admin: true
+      coderedeem.edit: true

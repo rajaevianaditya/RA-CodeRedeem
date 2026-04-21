@@ -1,0 +1,155 @@
+# CodeRedeem v1.0 by RajaAditya
+# GitHub: https://rajaaditya.my.id/
+
+prefix: "§8[§6CodeRedeem§8]"
+
+messages:
+  code-created: "§aCode %code% created successfully!"
+  code-deleted: "§aCode %code% deleted successfully!"
+  redeem-success: "§aSuccessfully redeemed code! Rewards given."
+  config-reloaded: "§aConfig reloaded successfully!"
+  code-not-found: "§cRedeem code not found!"
+  code-expired: "§cCode has expired!"
+  code-max-player: "§cCode has reached maximum player limit!"
+  already-redeemed: "§cYou have already used this code!"
+  no-permission: "§cYou don't have permission!"
+  invalid-arguments: "§cInvalid command usage!"
+  code-info: "§eDuration: §6%duration% hours | §eMax Players: §6%max_players%"
+  code-list: "§eActive codes: §6%codes%"
+  edit-reward-info: "§bEdit rewards via GUI or in codes.yml"
+  enter-custom-value: "§bPlease enter custom value in chat! (Type 'cancel' to cancel)"
+
+default-rewards:
+  - "eco give %player% 100"
+
+gui:
+  main:
+    title: "Edit Code: %code%"
+    commands: "§6Commands"
+    expires: "§eExpires: §6%hours% hours"
+    max-players: "§aMax Players: §6%count%"
+    save: "§aSave"
+    cancel: "§cCancel"
+  commands:
+    title: "Commands %code%"
+    add-command: "§aAdd Command"
+    edit-command: "§eEdit Command %number%"
+    delete-command: "§cDelete Command %number%"
+    back: "§7Back"
+  expires:
+    title: "Edit Expires"
+    option-1: "§e1 Hour"
+    option-6: "§e6 Hours"
+    option-12: "§e12 Hours"
+    option-24: "§e24 Hours"
+    custom: "§6Custom..."
+    back: "§7Back"
+  max-players:
+    title: "Edit Max Players"
+    option-10: "§a10 Players"
+    option-25: "§a25 Players"
+    option-50: "§a50 Players"
+    option-100: "§a100 Players"
+    custom: "§6Custom..."
+    back: "§7Back"
+
+gui-items:
+  commands:
+    material: "BLAZE_ROD"
+    name: "§6Commands"
+    lore:
+      - "§7Click to edit reward commands"
+  expires:
+    material: "CLOCK"
+    name: "§eExpires: §6%hours% hours"
+    lore:
+      - "§7Click to edit expiration time"
+  max-players:
+    material: "PLAYER_HEAD"
+    name: "§aMax Players: §6%count%"
+    lore:
+      - "§7Click to edit maximum players"
+  save:
+    material: "LIME_DYE"
+    name: "§aSave"
+    lore:
+      - "§7Save all changes"
+  cancel:
+    material: "RED_DYE"
+    name: "§cCancel"
+    lore:
+      - "§7Cancel without saving"
+  add-command:
+    material: "EMERALD"
+    name: "§aAdd Command"
+    lore:
+      - "§7Add new reward command"
+  edit-command:
+    material: "BOOK"
+    name: "§eEdit Command %number%"
+    lore:
+      - "§7Click to edit this command"
+  delete-command:
+    material: "BARRIER"
+    name: "§cDelete Command %number%"
+    lore:
+      - "§7Click to delete this command"
+  back:
+    material: "ARROW"
+    name: "§7Back"
+    lore:
+      - "§7Return to previous menu"
+  expires-1h:
+    material: "CLOCK"
+    name: "§e1 Hour"
+    lore:
+      - "§7Set expiration to 1 hour"
+  expires-6h:
+    material: "CLOCK"
+    name: "§e6 Hours"
+    lore:
+      - "§7Set expiration to 6 hours"
+  expires-12h:
+    material: "CLOCK"
+    name: "§e12 Hours"
+    lore:
+      - "§7Set expiration to 12 hours"
+  expires-24h:
+    material: "CLOCK"
+    name: "§e24 Hours"
+    lore:
+      - "§7Set expiration to 24 hours"
+  expires-custom:
+    material: "CLOCK"
+    name: "§6Custom..."
+    lore:
+      - "§7Set custom expiration time"
+  maxplayers-10:
+    material: "PLAYER_HEAD"
+    name: "§a10 Players"
+    lore:
+      - "§7Set maximum to 10 players"
+  maxplayers-25:
+    material: "PLAYER_HEAD"
+    name: "§a25 Players"
+    lore:
+      - "§7Set maximum to 25 players"
+  maxplayers-50:
+    material: "PLAYER_HEAD"
+    name: "§a50 Players"
+    lore:
+      - "§7Set maximum to 50 players"
+  maxplayers-100:
+    material: "PLAYER_HEAD"
+    name: "§a100 Players"
+    lore:
+      - "§7Set maximum to 100 players"
+  maxplayers-custom:
+    material: "PLAYER_HEAD"
+    name: "§6Custom..."
+    lore:
+      - "§7Set custom player limit"
+
+settings:
+  auto-cleanup: true
+  cleanup-interval: 10
