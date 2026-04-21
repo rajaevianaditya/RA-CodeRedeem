@@ -271,7 +271,7 @@ A: This is a known issue. Use manual editing in codes.yml as workaround.
 
 ## 🛠️ Building from Source
 
-git clone https://github.com/RajaAditya/CodeRedeem.git
+git clone https://github.com/rajaevianaditya/RA-CodeRedeem.git
 cd CodeRedeem
 mvn clean package
 
@@ -286,7 +286,7 @@ MIT License - See LICENSE file for details
 ## 👤 Author
 
 RajaAditya
-GitHub: https://github.com/RajaAditya
+Website : https://rajaaidtya.my.id/
 
 ---
 
